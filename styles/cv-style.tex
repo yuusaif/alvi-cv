@@ -20,12 +20,18 @@
 \titleformat{\section}{\large\bfseries}{}{0pt}{}
 \titlespacing*{\section}{0pt}{0.55em}{0.25em}
 
+% Shared spacing for every major CV section.
+\newlength{\cvsectiongap}
+\setlength{\cvsectiongap}{12pt}
+\newlength{\cvsectionbodygap}
+\setlength{\cvsectionbodygap}{8pt}
+
 \newcommand{\cvsection}[1]{%
-  \par\vspace{0.8em}
+  \par\addvspace{\cvsectiongap}
   \noindent{\large\textbf{#1}}\par
   \vspace{-0.6em}
   \noindent\rule{\linewidth}{0.12pt}\par
-  \vspace{0.8em}
+  \vspace{\cvsectionbodygap}
 }
 
 \newcommand{\entry}[3]{%
